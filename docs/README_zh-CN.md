@@ -4,8 +4,7 @@
 <p><strong>Radar–Vision Intrusion Toolkit and Dataset</strong></p>
 
 <h3>
-From Image-Defined Regions to Metric Boundaries:<br>
-Radar–Vision Fusion for Railway Pedestrian Intrusion Monitoring Under Degraded Visibility
+Radar–Vision Measurement of Pedestrian-to-Boundary Distance for Railway Intrusion Monitoring Under Degraded Visibility
 </h3>
 <p>
 Yaoyu Jiang ,  Quan Zhou ,  Zijun Long ,  Hao Wang<br>
@@ -15,8 +14,8 @@ Xiaoguang Wei ,  Mohammad Shahidehpour
   <a href="https://github.com/ChiangJYY/Radar-Vision-Fusion">
     <img src="https://img.shields.io/badge/RaVIT-GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="RaVIT source code">
   </a>
-  <a href="#公开数据集-ravid--radarvision-intrusion-dataset">
-    <img src="https://img.shields.io/badge/RaVID-Available%20on%20Request-007EC6?style=for-the-badge" alt="RaVID dataset available on request">
+  <a href="#下载与储存">
+    <img src="https://img.shields.io/badge/RaVID-Download-007EC6?style=for-the-badge" alt="RaVID dataset download">
   </a>
   <a href="mailto:yaoyujiang@hnu.edu.cn">
     <img src="https://img.shields.io/badge/Contact-Email-00875A?style=for-the-badge" alt="Contact">
@@ -44,7 +43,7 @@ Xiaoguang Wei ,  Mohammad Shahidehpour
 
 **RaVIT（Radar–Vision Intrusion Toolkit）** 面向低能见度条件下的铁路行人入侵监测，公开 **ECDR-GAT** 区域边界重建、**Trans-DKF** 自适应雷达视觉融合，以及数据读取、标定、多目标跟踪、区域关系判断和评测工具。
 
-配套公开数据集 **RaVID（Radar–Vision Intrusion Dataset）** 包含操场、草地和铁路场景的摄像头、雷达、UWB 记录，另提供标定相关文件与传感器数据采集工具。原始数据通过邮件联系申请获取。
+配套公开数据集 **RaVID（Radar–Vision Intrusion Dataset）** 包含操场、草地和铁路场景的摄像头、雷达、UWB 记录，另提供标定相关文件与传感器数据采集工具。数据获取方式见[下载与储存](#下载与储存)。
 
 ## 项目结构
 
@@ -547,16 +546,10 @@ K = [2342.418428     0.000000  1208.230220
 
 ### 下载与储存
 
-RaVID 数据集仅供非商业科研使用。申请前，**请阅读[《RaVID 数据集非商业科研使用协议》](RaVID_数据集非商业科研使用协议.docx)，无需打印、签字或提交扫描件。请向 [yaoyujiang@hnu.edu.cn](mailto:yaoyujiang@hnu.edu.cn) 发送申请邮件，注明真实姓名、所属单位、研究项目与用途，并在申请邮件中加入以下声明：**
+RaVID 数据集仅供非商业科研使用。请在获取数据前阅读[《RaVID 数据集非商业科研使用协议》](RaVID_数据集非商业科研使用协议.docx)。下载数据集，或通过邮寄硬盘接收并使用数据集，即表示你已阅读并同意遵守该协议。
 
-> 本人已阅读、理解并接受《RaVID 数据集非商业科研使用协议》（版本：2026-10-18.1）全部条款，特别是非商业使用、模型发布、隐私保护、授权终止及免责规定。
-
-我们收到并确认协议后，将通过邮件提供数据获取方式，RaVID 提供以下两种获取方式，请在申请邮件中注明您的选择：
-
-1. **服务器在线下载**：通过我们搭建的数据服务器下载。
-2. **邮寄硬盘**：通过邮寄硬盘的方式获取数据，硬盘及邮寄费用另行确认。
-
-在线下载地址、访问方式及硬盘邮寄安排均通过邮件沟通提供。请保留申请邮件、授权确认邮件及所接受的协议版本。原始数据不随代码仓库上传。
+- **在线下载**：[夸克网盘](https://pan.quark.cn/s/c7cb91a1d357)，提取码 `Z7W1`。
+- **邮寄硬盘**：如需通过硬盘获取数据，请联系 [yaoyujiang@hnu.edu.cn](mailto:yaoyujiang@hnu.edu.cn)，协商硬盘寄送与回寄安排。
 
 ### 评价协议
 
@@ -588,8 +581,8 @@ RaVID 数据集仅供非商业科研使用。申请前，**请阅读[《RaVID �
 
 ```bibtex
 @article{jiang2026ravitd,
-  title={From Image-Defined Regions to Metric Boundaries: Radar--Vision Fusion for Railway Pedestrian Intrusion Monitoring Under Degraded Visibility},
-  author={Yaoyu Jiang, Quan Zhou, Zijun Long, Hao Wang，Xiaoguang Wei, Mohammad Shahidehpour},
+  title={Radar--Vision Measurement of Pedestrian-to-Boundary Distance for Railway Intrusion Monitoring Under Degraded Visibility},
+  author={Jiang, Yaoyu and Zhou, Quan and Long, Zijun and Wang, Hao and Wei, Xiaoguang and Shahidehpour, Mohammad},
 }
 ```
 

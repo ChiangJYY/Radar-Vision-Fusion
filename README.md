@@ -4,8 +4,7 @@
 <p><strong>Radar–Vision Intrusion Toolkit and Dataset</strong></p>
 
 <h3>
-From Image-Defined Regions to Metric Boundaries:<br>
-Radar–Vision Fusion for Railway Pedestrian Intrusion Monitoring Under Degraded Visibility
+Radar–Vision Measurement of Pedestrian-to-Boundary Distance for Railway Intrusion Monitoring Under Degraded Visibility
 </h3>
 <p>
 Yaoyu Jiang ,  Quan Zhou ,  Zijun Long ,  Hao Wang<br>
@@ -15,8 +14,8 @@ Xiaoguang Wei ,  Mohammad Shahidehpour
   <a href="https://github.com/ChiangJYY/Radar-Vision-Fusion">
     <img src="https://img.shields.io/badge/RaVIT-GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="RaVIT source code">
   </a>
-  <a href="#public-dataset-ravid--radarvision-intrusion-dataset">
-    <img src="https://img.shields.io/badge/RaVID-Available%20on%20Request-007EC6?style=for-the-badge" alt="RaVID dataset available on request">
+  <a href="#download-and-storage">
+    <img src="https://img.shields.io/badge/RaVID-Download-007EC6?style=for-the-badge" alt="RaVID dataset download">
   </a>
   <a href="mailto:yaoyujiang@hnu.edu.cn">
     <img src="https://img.shields.io/badge/Contact-Email-00875A?style=for-the-badge" alt="Contact">
@@ -43,7 +42,7 @@ Xiaoguang Wei ,  Mohammad Shahidehpour
 
 **RaVIT (Radar–Vision Intrusion Toolkit)** is designed for railway pedestrian intrusion monitoring under low-visibility conditions and provides **ECDR-GAT** region boundary reconstruction, **Trans-DKF** adaptive radar–vision fusion, as well as tools for data reading, calibration, multi-object tracking, region relationship determination, and evaluation.
 
-The accompanying public dataset **RaVID (Radar–Vision Intrusion Dataset)** contains camera, radar, and UWB recordings from playground, lawn, and railway scenes, along with calibration-related files and sensor data acquisition tools. Access to the raw data can be requested by email.
+The accompanying public dataset **RaVID (Radar–Vision Intrusion Dataset)** contains camera, radar, and UWB recordings from playground, lawn, and railway scenes, along with calibration-related files and sensor data acquisition tools. See [Download and Storage](#download-and-storage) for access details.
 
 ## Project Structure
 
@@ -545,16 +544,10 @@ During acquisition, a common origin on the same ground plane is used to establis
 
 ### Download and Storage
 
-RaVID is available for noncommercial research use only. Before applying, **please read the [RaVID Dataset Non-Commercial Research Use Agreement](docs/RaVID_Dataset_Non_Commercial_Research_Use_Agreement.docx). You do not need to print or sign it or submit a scanned copy. Please send an application email to [yaoyujiang@hnu.edu.cn](mailto:yaoyujiang@hnu.edu.cn), stating your real name, affiliation, research project, and intended use, and include the following statement in your application email:**
+RaVID is available for noncommercial research only. Please read the [RaVID Dataset Noncommercial Research Use Agreement](docs/RaVID_Dataset_Non_Commercial_Research_Use_Agreement.docx) before obtaining the data. By downloading the dataset, or by receiving it on a hard drive and using it, you acknowledge that you have read and agree to the terms.
 
-> I have read, understood, and accepted all terms of the RaVID Dataset Non-Commercial Research Use Agreement (version: 2026-10-18.1), particularly the provisions on noncommercial use, model release, privacy protection, termination of authorization, and disclaimers.
-
-After receiving and confirming the agreement, we will provide data access instructions by email. RaVID offers the following two access methods; please indicate your choice in your application email:
-
-1. **Online server download**: Download from the data server we have set up.
-2. **Hard-drive shipment**: Obtain the data by shipping a hard drive; the hard-drive and shipping costs will be confirmed separately.
-
-The download URL, access instructions, and hard-drive shipping arrangements are provided through email correspondence. Please retain your application email, authorization confirmation email, and the version of the agreement you accepted. The raw data are not uploaded with the code repository.
+- **Online download** — [Quark Drive](https://pan.quark.cn/s/c7cb91a1d357). Extraction code: `Z7W1`.
+- **Hard-drive shipment** — To obtain the dataset on a hard drive, email [yaoyujiang@hnu.edu.cn](mailto:yaoyujiang@hnu.edu.cn) to arrange shipment and return of the drive.
 
 ### Evaluation Protocol
 
@@ -586,8 +579,8 @@ If you find our work helpful for your research, please consider citing our paper
 
 ```bibtex
 @article{jiang2026ravitd,
-  title={From Image-Defined Regions to Metric Boundaries: Radar--Vision Fusion for Railway Pedestrian Intrusion Monitoring Under Degraded Visibility},
-  author={Yaoyu Jiang, Quan Zhou, Zijun Long, Hao Wang，Xiaoguang Wei, Mohammad Shahidehpour},
+  title={Radar--Vision Measurement of Pedestrian-to-Boundary Distance for Railway Intrusion Monitoring Under Degraded Visibility},
+  author={Jiang, Yaoyu and Zhou, Quan and Long, Zijun and Wang, Hao and Wei, Xiaoguang and Shahidehpour, Mohammad},
 }
 ```
 
